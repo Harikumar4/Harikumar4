@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="72" viewBox="0 0 300 72">
+<style>
+.s{font-family:'Segoe UI', -apple-system, Helvetica, Arial, sans-serif;} .m{font-family:ui-monospace, SFMono-Regular, Consolas, Menlo, monospace;}
+.arrow{transition:transform .2s;}
+</style>
+<rect x="1" y="1" width="298" height="70" rx="14" fill="#0F1419" stroke="#263040" stroke-width="2"/><rect x="16" y="16" width="40" height="40" rx="9" fill="#F5A524"/><circle cx="36" cy="36" r="11" fill="none" stroke="#0F1419" stroke-width="2"/><ellipse cx="36" cy="36" rx="5" ry="11" fill="none" stroke="#0F1419" stroke-width="2"/><line x1="25" y1="36" x2="47" y2="36" stroke="#0F1419" stroke-width="2"/><text class="s" x="72" y="33" font-size="18" font-weight="700" fill="#E6EDF3">Portfolio</text><text class="m" x="72" y="54" font-size="13" fill="#8B98A9">harikumar4.github.io</text><text class="s" x="278" y="43" font-size="20" fill="#8B98A9" text-anchor="end">↗</text>
+</svg>

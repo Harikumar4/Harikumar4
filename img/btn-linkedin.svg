@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="72" viewBox="0 0 300 72">
+<style>
+.s{font-family:'Segoe UI', -apple-system, Helvetica, Arial, sans-serif;} .m{font-family:ui-monospace, SFMono-Regular, Consolas, Menlo, monospace;}
+.arrow{transition:transform .2s;}
+</style>
+<rect x="1" y="1" width="298" height="70" rx="14" fill="#0F1419" stroke="#263040" stroke-width="2"/><rect x="16" y="16" width="40" height="40" rx="9" fill="#0A66C2"/><text class="s" x="36" y="44" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">in</text><text class="s" x="72" y="33" font-size="18" font-weight="700" fill="#E6EDF3">LinkedIn</text><text class="m" x="72" y="54" font-size="13" fill="#8B98A9">in/hari-kumar4</text><text class="s" x="278" y="43" font-size="20" fill="#8B98A9" text-anchor="end">↗</text>
+</svg>
