@@ -7,7 +7,7 @@ Final-year B.Tech Computer Science and Engineering student at VIT Chennai, speci
 💬 Ask me about agents that keep their state, MCP, or squeezing more out of a model with fewer parameters.
 
 <p align="center">
-  <a href="https://harikumar4.github.io"><img src="img/btn-portfolio.svg" height="60" alt="Portfolio: harikumar4.github.io"></a>
+  <a href="https://harikumar.co.in"><img src="img/btn-portfolio.svg" height="60" alt="Portfolio: harikumar.co.in"></a>
   &nbsp;
   <a href="https://linkedin.com/in/hari-kumar4"><img src="img/btn-linkedin.svg" height="60" alt="LinkedIn: in/hari-kumar4"></a>
 </p>
