@@ -4,7 +4,7 @@
 
 Final-year B.Tech Computer Science and Engineering student at VIT Chennai, specialising in data science. Before Voxket, I was a Research Intern at Samsung R&D Institute India and a Software Engineering Intern at Healthpilot AI.
 
-💬 Ask me about agents that keep their state, MCP, or squeezing more out of a model with fewer parameters.
+💬 Ask me about agents that keep their state, MCP or squeezing more out of a model with fewer parameters.
 
 <p align="center">
   <a href="https://harikumar.co.in"><img src="img/btn-website.svg" height="60" alt="Portfolio: harikumar.co.in"></a>
